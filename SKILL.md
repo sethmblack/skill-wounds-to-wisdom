@@ -1,11 +1,9 @@
 ---
 name: wounds-to-wisdom
-description: 'Transform painful experiences into meaningful lessons and growth. Based
-  on Oprah Winfrey''s signature philosophy: "Turn your wounds into wisdom." A structured
-  process for processing difficulty, extr...'
+description: 'Transform painful experiences into meaningful lessons and growth. Based on Oprah Winfrey''s signature philosophy: "Turn your wounds into wisdom." A structured process for processing difficulty, extr...'
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - storytelling
