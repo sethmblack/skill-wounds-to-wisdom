@@ -3,8 +3,8 @@ name: wounds-to-wisdom
 description: 'Transform painful experiences into meaningful lessons and growth. Based on Oprah Winfrey''s signature philosophy: "Turn your wounds into wisdom." A structured process for processing difficulty, extr...'
 license: MIT
 metadata:
+  version: 1.0.5338
   author: sethmblack
-  version: 1.0.5337
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - storytelling
